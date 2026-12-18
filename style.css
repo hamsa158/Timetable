@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef2f7;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    color: #273c75;
+    margin-bottom: 10px;
+}
+
+header p { color: #777; }
+
+.form-section, .table-section { margin-bottom: 35px; }
+
+h2 {
+    color: #273c75;
+    margin-bottom: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    outline: none;
+}
+
+input:focus, select:focus { border-color: #273c75; }
+
+button {
+    padding: 12px 20px;
+    background: #273c75;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover { background: #192a56; }
+
+.table-container { overflow-x: auto; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 14px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th { background: #273c75; color: white; }
+
+tr:nth-child(even) { background: #f2f5fa; }
+
+.buttons { margin-top: 20px; }
+
+.clear, .delete-btn { background: #e84118; }
+.clear:hover, .delete-btn:hover { background: #c23616; }
+.edit-btn { background: #44bd32; }
+.edit-btn:hover { background: #2f9e22; }
+
+@media (max-width: 650px) {
+    body { padding: 10px; }
+    .container { padding: 15px; }
+    .form-grid { grid-template-columns: 1fr; }
+}
+
+@media print {
+    .form-section, .buttons, th:last-child, td:last-child { display: none; }
+    body { background: white; padding: 0; }
+    .container { box-shadow: none; }
+}

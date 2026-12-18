@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timetable Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📅 Timetable Generator</h1>
+            <p>Create and manage your weekly class timetable</p>
+        </header>
+
+        <section class="form-section">
+            <h2>Add Timetable Details</h2>
+            <div class="form-grid">
+                <div>
+                    <label for="day">Day</label>
+                    <select id="day">
+                        <option value="">Select Day</option>
+                        <option>Monday</option><option>Tuesday</option>
+                        <option>Wednesday</option><option>Thursday</option>
+                        <option>Friday</option><option>Saturday</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="time">Time</label>
+                    <select id="time">
+                        <option value="">Select Time</option>
+                        <option>09:00 - 10:00</option>
+                        <option>10:00 - 11:00</option>
+                        <option>11:00 - 12:00</option>
+                        <option>12:00 - 01:00</option>
+                        <option>02:00 - 03:00</option>
+                        <option>03:00 - 04:00</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" placeholder="Enter Subject">
+                </div>
+                <div>
+                    <label for="faculty">Faculty Name</label>
+                    <input type="text" id="faculty" placeholder="Enter Faculty Name">
+                </div>
+                <div>
+                    <label for="room">Room Number</label>
+                    <input type="text" id="room" placeholder="Enter Room Number">
+                </div>
+            </div>
+            <button id="addButton">Add to Timetable</button>
+        </section>
+
+        <section class="table-section">
+            <h2>Weekly Timetable</h2>
+            <div class="table-container">
+                <table id="timetable">
+                    <thead>
+                        <tr>
+                            <th>Day</th><th>Time</th><th>Subject</th>
+                            <th>Faculty</th><th>Room</th><th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <tr><td colspan="6">No timetable generated yet.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="buttons">
+                <button id="downloadButton">Download CSV</button>
+                <button id="printButton">Print Timetable</button>
+                <button class="clear" id="clearButton">Clear All</button>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
